@@ -24,7 +24,7 @@ RUN printf '%s\n' \
 
 RUN go build -o /out/app1 main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /app
 COPY --from=build /out/app1 ./app1
